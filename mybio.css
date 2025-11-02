@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #fdf1ef;
+}
+
+#main-heading {
+  color: #6054e7;
+  font-size: 24px;
+}
+
+.intro-paragraph {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+img {
+  width: 150px;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+img.hovered {
+  box-shadow: 0 0 10px #432fd4;
+  transform: scale(1.05);
+}
+
+.hobby-list {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+a {
+  color: #242167;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

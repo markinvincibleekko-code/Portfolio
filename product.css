@@ -1,0 +1,73 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #f4f7ff;
+  color: #333;
+}
+
+footer {
+  text-align: center;
+  font-size: 0.875rem;
+  color: #00e5ff;
+  margin-top: 40px;
+  padding: 10px 0;
+}
+
+h1,
+h2 {
+  color: #2c3e50;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+  transition: filter 0.3s ease;
+}
+
+img:hover {
+  filter: sepia(1) hue-rotate(190deg) saturate(3);
+}
+
+.text-input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+#submit-button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#submit-button:hover {
+  background-color: #0056b3;
+}
+
+button {
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Visited link style */
+a.visited-link {
+  color: #ff9500 !important;
+  text-decoration: underline !important;
+  opacity: 0.7;
+}
+
+/* Form highlight style */
+.form-highlight {
+  background-color: #80a2ff !important;
+  border: 1px solid #80b7ff !important;
+  padding: 15px !important;
+  border-radius: 5px !important;
+  transition: all 0.3s ease;
+}
